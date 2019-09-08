@@ -3,7 +3,7 @@
 - Balise : `{}`  
 - Exemple : `{"poire" "pomme"}`  
 - Explication :  
-Les dict permet d'associer une valeur (de tout et n'importe quel type) à une clé (de type str, pos, neg, tuple). La clé permet de récupérer la valeur.  
+Les dict permettent d'associer une valeur (de tout et n'importe quel type) à une clé (de type str, pos, neg, tuple). La clé permet de récupérer la valeur.  
 - En prog : 
 ```lua
 {
@@ -59,8 +59,8 @@ Les str c'est du texte tout simplement, on peut mettre tout est n'importe quoi d
     - `"` : Et oui, si vous remettez la balise dedans, cela va fermer le str, du coup il faut utiliser `\` juste avant pour l'ignorer  
     - `:` : Comme pour l'autre symbole, utilisez `\` pour l'ignorer, mais c'est seulement nécessaire si le texte est dans une condition  
 Vous pouvez aussi utiliser les retours à la ligne `\n` et les tabulations `\t`  
-Les redirections ne sont utilisable que si vous mettez `r` juste avant le str, exemple : `r"pouf #paf#"`  
-Les str avec redirection peuvent être utilisés sans être appelés, si vous les appelez vous pouvez passez en paramètre des valeurs
+Les redirections ne sont utilisables que si vous mettez `r` juste avant le str, exemple : `r"pouf #paf#"`  
+Les str avec redirection peuvent être utilisés sans être appelés, si vous les appelez vous pouvez passer en paramètre des valeurs
 - Code : 
 ```lua
 {
@@ -92,7 +92,7 @@ Résultat : `+97`
 - Balise : `+`  
 - Exemple : `+123`  
 - Explication :  
-Ce sont les nombres positifs, il peuvent s'additionner, se soustraire, être entier ou décimal, bref ce sont des nombres  
+Ce sont les nombres positifs, ils peuvent s'additionner, se soustraire, être entiers ou décimaux, bref ce sont des nombres  
 - Code : 
 ```lua
 {
@@ -123,7 +123,7 @@ Résultat : `-22`
 - Balise : `1` et `0`
 - Exemple : `1"C'est vrai"`
 - Explication :  
-Les bool indique si c'est vrai `1` ou faux `0`, et possède un commentaire personnalisable qui est comme un str  
+Les bool indiquent si c'est vrai `1` ou faux `0`, et possède un commentaire personnalisable qui est comme un str  
 - Code : 
 ```lua
 {
@@ -138,7 +138,7 @@ Résultat : `1""`
 - Balise : `O`
 - Exemple : `O"C'est vide"`
 - Explication :  
-Les none c'est... rien, qu'on renvoie par exemple dans une condition si on ne veux rien renvoyer, ils possède aussi un commentaire personnalisable qui est comme un str  
+Les none c'est... rien, qu'on renvoie par exemple dans une condition si on ne veut rien renvoyer, ils possèdent aussi un commentaire personnalisable qui est comme un str  
 - Code : 
 ```lua
 {
@@ -153,8 +153,8 @@ Résultat : `1""`
 - Balise : `=`  
 - Exemple : `=3*(10+2)`  
 - Explication :  
-C'est le façons de faire des calculs, les redirections peuvent être utilisée, exemple : `=6*#nbr_oiseaux#+2`  
-Ils peuvent être utilisés sans être appelés, si vous les appelez vous pouvez passez en paramètre des valeurs, utile si vous avez mit des redirections
+C'est la façon de faire des calculs, les redirections peuvent être utilisées, exemple : `=6*#nbr_oiseaux#+2`  
+Ils peuvent être utilisées sans être appelés, si vous les appelez vous pouvez passer en paramètre des valeurs, utile si vous avez mis des redirections
 - Code : 
 ```lua
 {
@@ -189,7 +189,7 @@ Résultat : `"a est dans arbre !"`
 - Balise : `Aucune`  
 - Exemple : `((+1 +4 +5), "pomme")`  
 - Explication :  
-Les result sont un type un peu spécial, on ne peut pas en créer, et on l'obtient si il y a plusieurs renvoie dans une  condition. C'est une sorte de mélange d'un tuple et d'un dict, le tuple contient les valeurs dans leur ordre d'envoie, et le dictionnaire contient les valeurs en fonction de l'action qui les as envoyées.  
+Les result sont un type un peu spécial, on ne peut pas en créer, et on l'obtient si il y a plusieurs renvoie dans une  condition. C'est une sorte de mélange d'un tuple et d'un dict, le tuple contient les valeurs dans leur ordre d'envoie, et le dictionnaire contient les valeurs en fonction de l'action qui les a envoyée.  
 - Code : 
 ```lua
 {
