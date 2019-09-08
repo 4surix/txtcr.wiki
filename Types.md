@@ -12,7 +12,7 @@ Les dict permet d'associer une valeur (de tout et n'importe quel type) à une cl
     }
 }
 
-#"pouet"|"pomme"#
+#pouet|"pomme"#
 ```  
 Résultat : `"poire"`
 
@@ -30,7 +30,7 @@ Les list permettent de contenir des objets à la suite, pour récupérer un obje
     ]
 }
 
-#"pouet"|+1# 
+##"pouet"#|+1# 
 ```  
 Résultat : `"poire"`
 ## tuple
@@ -47,7 +47,7 @@ C'est pareil que les list, sauf qu'un tuple ne peut pas être modifier !
     )
 }
 
-#"pouet"|+1# 
+#pouet|+1# 
 ```  
 Résultat : `"poire"`
 ## str
@@ -83,7 +83,7 @@ Il n'y a pas vraiment de particularité (pour le moment en tout cas) avec ce typ
     "pouet" 'arbre'
 }
 
-#"pouet"|+0# 
+##"pouet"#|+0# 
 ```  
 Résultat : `+97`
 
@@ -181,7 +181,7 @@ Les conditions sont composées de comparaisons et/ou d'actions, elles sont oblig
     :
 }
 
-pouet({"mot" "arbre"})
+"pouet"({"mot" "arbre"})
 ```  
 Résultat : `"a est dans arbre !"`
 ## result
