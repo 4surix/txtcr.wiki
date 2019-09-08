@@ -1,3 +1,23 @@
+**dict**
+
+- Balise : `{}`  
+- Exemple : `{"poire" "pomme"}`  
+- Explication :  
+Les dict permet d'associer une valeur (de tout et n'importe quel type) à une clé (de type str, pos, neg, tuple). La clé permet de récupérer la valeur.  
+
+**list**  
+
+- Balise : `[]`  
+- Exemple : `["pouet" +12]`  
+- Explication :  
+Les list permettent de contenir des objets à la suite, pour récupérer un objet il faut sa position, attention on commence par 0 !  
+
+**tuple**  
+
+- Balise : `()`  
+- Exemple : `(-14 "buisson")`  
+- Explication :  
+C'est pareil que les list, sauf qu'un tuple ne peut pas être modifier !  
 
 **str**
 
@@ -60,3 +80,10 @@ Ils peuvent être utilisés sans être appelés, si vous les appelez vous pouvez
 - Exemple : `: "a" inn "arbre" :`  
 - Explication :  
 Les conditions sont composées de comparaisons et/ou d'actions, elles sont obligatoirement appelable
+
+**result**  
+
+- Balise : `Aucune`  
+- Exemple : `((+1 +4 +5), "pomme")`  
+- Explication :  
+Les result sont un type un peu spécial, on ne peut pas en créer, et on l'obtient si il y a plusieurs renvoie dans une  condition 
