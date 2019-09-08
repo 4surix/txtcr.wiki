@@ -1,6 +1,4 @@
 
-### Types
-
 **str**
 
 - Balise : `"`  
