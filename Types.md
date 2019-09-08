@@ -21,7 +21,7 @@ Résultat : `"poire"`
 - Balise : `[]`  
 - Exemple : `["pouet" +12]`  
 - Explication :  
-Les list permettent de contenir des objets à la suite, pour récupérer un objet il faut sa position, attention on commence par 0 ! ex : #inst_list|+0#  
+Les list permettent de contenir des objets à la suite, pour récupérer un objet il faut sa position, attention on commence par 0 !  
 - En prog : 
 ```lua
 {
