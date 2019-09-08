@@ -1,3 +1,3 @@
-- Types
-- Comparaisons
-- Actions
+- [Types](https://github.com/4surix/txtcr/wiki/Types)
+- [Comparaisons](https://github.com/4surix/txtcr/wiki/Comparaisons)
+- [Actions](https://github.com/4surix/txtcr/wiki/Actions)
