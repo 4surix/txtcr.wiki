@@ -130,7 +130,7 @@ C'est un nombre, mais qui n'a pas de signe, il est ni positif, ni négatif, et i
 {
     "pouet" : acts
         >set> nbr 10
-        >cvt> pos nbr
+        >cvt> nbr ("pos" nbr)
     : 
 }
 
