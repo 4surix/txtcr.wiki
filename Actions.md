@@ -70,3 +70,10 @@ Exemple :
 - `<try< (cond())` : Essaye d'appeler 'cond' et d’exécuter ses actions, si tout ce passe bien renvoie le résultat, sinon renvoie l'erreur mais ne coupe pas le programme  
 - `<try< (cond() "Ho mince !")` : Essaye d'appeler 'cond' et d’exécuter ses actions, si tout ce passe bien renvoie le résultat sinon renvoie "Ho mince !"
 - `>try> fraise (cond() "Ho mince !")` : Essaye d'appeler 'cond' et d’exécuter ses actions, si tout ce passe bien enregistre le résultat dans la variable fraise, sinon enregistre "Ho mince !"
+
+## cvt
+Convertie la valeur en le type choisie  
+Exemple :  
+- `<cvt< (pos pomme)` : Convertie et renvoie la valeur de la variable pomme en pos  
+- `<cvt< (pos "5")` : Convertie et renvoie la valeur "5" de type str en pos  
+- `>cvt> fraise (str pomme)` : Convertie et sauvegarde dans la variable fraise la valeur de la variable pomme en str  
