@@ -118,6 +118,26 @@ Pareil que les pos mais cela concerne les nombres négatifs
 =#pouet#-5.5
 ```  
 Résultat : `-22`
+
+## nbr
+
+- Balise : `Aucune`  
+- Exemple : `65`  
+- Explication :  
+C'est un nombre, mais qui n'a pas de signe, il est ni positif, ni négatif, et il ne peut pas être modifier, c'est utile dans certaine situation (fin je crois). Vous pouvez toujours convertir le nbr en pos ou neg ou même en str suivant votre utilisation.
+- Code : 
+```lua
+{
+    "pouet" : acts
+        >set> nbr 10
+        >cvt> pos nbr
+    : 
+}
+
+=#pouet()#-3
+```  
+Résultat : `+7`
+
 ## bool
 
 - Balise : `1` et `0`
