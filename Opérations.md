@@ -21,6 +21,21 @@ Exemple :
 =1*2*3
 ```
 Résultat : `+6`
+## /
+Et maintenant voilà la division !  
+Exemple :  
+```lua
+=1/2/3
+```
+Résultat : `+0.166666666...`
+## \
+Et maintenant voilà la division !  
+Non ce n'est pas un doublon, c'est une division mais son résultat est un entier quoi qu'il arrive.  
+Exemple :  
+```lua
+=1\2\3
+```
+Résultat : `+0`
 ## %
 Et le modulo, le reste d'une division !  
 Exemple :  
