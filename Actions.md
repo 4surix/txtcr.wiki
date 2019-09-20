@@ -22,7 +22,7 @@ Exemple :
 ## del
 Supprime la variable  
 Exemple :  
-- `del pomme` Supprime la variable pomme
+- `del pomme poire` Supprime la variable pomme et poire
 
 ## eli
 Supprime valeur à variable 
