@@ -1,3 +1,34 @@
+## bloc 
+
+- Balise : `<>`  
+- Exemple : `<N#Exemple I#{"a" "b"}>`  
+- Explication :  
+Les bloc peuvent être constitué d'un nom, d'un "main", de "base", et d'infos.  
+Aucune de ces catégories son obligatoire.  
+    - Le nom du bloc, définie avec la balise `N#`, ne sert pas à grand chose, mise à part pour les erreurs cela donne le nom du bloc où l'erreur à été levée.  
+    - Le "main" d'un bloc, définie avec la balise `M#`, permet de rendre le bloc appelable et la valeur écrite à coter doit être le nom de la variable (définie dans les infos du bloc) qui contient l'objet à appelé, si cette objet n'est pas appelable cela renvoie l'objet tel quel.  
+    - Les "bases" d'un bloc, définie avec la balise `B#`, permet de mettre à des variables une valeur de base, cela permet dans un cas où une variable n'est définie nul part dans le programme de piocher dans les bases en dernier recourt.  
+    - Les infos d'un bloc, défini avec la balise `I#`, c'est toute les variables du bloc, comme un dict (voir juste en bas).   
+
+En résumé, un bloc c'est un dict, avec un nom et la possibilité de mettre des valeur par défaut pour certaine variable et de le rendre appelable en mettant le nom de la variable à appeler.  
+- En prog : 
+```lua
+<
+    N#"Pouf"
+    B#{"pomme" "rouge"}
+    M#"début"
+    I#{
+        "pouet" : acts
+            get pomme
+        :|
+        "début" "fraise" 
+    }
+>
+
+pouet()
+```  
+Résultat : `"rouge"`
+
 ## dict
 
 - Balise : `{}`  
@@ -12,7 +43,7 @@ Les dict permettent d'associer une valeur (de tout et n'importe quel type) à un
     }
 }
 
-#pouet|"pomme"#
+#pouet "pomme"#|
 ```  
 Résultat : `"poire"`
 
@@ -30,7 +61,7 @@ Les list permettent de contenir des objets à la suite, pour récupérer un obje
     ]
 }
 
-##"pouet"#|+1# 
+##"pouet"#| +1#|
 ```  
 Résultat : `"poire"`
 ## tuple
@@ -47,20 +78,36 @@ C'est pareil que les list, sauf qu'un tuple ne peut pas être modifié !
     )
 }
 
-#pouet|+1# 
+#pouet +1#|
 ```  
 Résultat : `"poire"`
+
 ## str
 
 - Balise : `"`  
 - Exemple : `"Pomme de terre"`  
 - Explication :  
-Les str c'est du texte tout simplement, on peut mettre tout est n'importe quoi dedans, sauf 2 exceptions :  
+Les str c'est du texte tout simplement, on peut mettre tout est n'importe quoi dedans, sauf 1 exceptions :  
     - `"` : Et oui, si vous remettez la balise dedans, cela va fermer le str, du coup il faut utiliser `\` juste avant pour l'ignorer  
-    - `:` : Comme pour l'autre symbole, utilisez `\` pour l'ignorer, mais c'est seulement nécessaire si le texte est dans une condition  
-Vous pouvez aussi utiliser les retours à la ligne `\n` et les tabulations `\t`  
-Les redirections ne sont utilisables que si vous mettez `r` juste avant le str, exemple : `r"pouf #paf#"`  
-Les str avec redirection peuvent être utilisés sans être appelés, si vous les appelez vous pouvez passer en paramètre des valeurs
+Vous pouvez aussi utiliser les retours à la ligne `\n` et les tabulations `\t`.  
+- Code : 
+```lua
+{
+    "pouet" "pomme #paf#"
+}
+
+#pouet#|
+```  
+Résultat : `"pomme #paf#"`
+
+## rstr
+
+- Balise : `r"`  
+- Exemple : `r"Pomme de terre"`  
+- Explication :  
+C'est un str mais avec les redirections activées.  
+`Pomme #poire# !` dans un str les `#` sont considérés comme de simple caractère, mais dans un str avec redirection activé le langage va chercher ce qui il a entre les `#` donc ici `poire`.  
+Les str avec redirection peuvent être utilisés sans être appelés, si vous les appelez vous pouvez passer en paramètre des valeurs.  
 - Code : 
 ```lua
 {
@@ -83,7 +130,7 @@ Il n'y a pas vraiment de particularité (pour le moment en tout cas) avec ce typ
     "pouet" 'arbre'
 }
 
-##"pouet"#|+0# 
+##"pouet"#| +0#|
 ```  
 Résultat : `+97`
 
@@ -99,7 +146,7 @@ Ce sont les nombres positifs, ils peuvent s'additionner, se soustraire, être en
     "pouet" +12
 }
 
-=#pouet#+10 
+=pouet+10;
 ```  
 Résultat : `+22`
 
@@ -115,7 +162,7 @@ Pareil que les pos mais cela concerne les nombres négatifs
     "pouet" -16.5
 }
 
-=#pouet#-5.5
+=(pouet - 5.5);
 ```  
 Résultat : `-22`
 
@@ -129,12 +176,12 @@ C'est un nombre, mais qui n'a pas de signe, il est ni positif, ni négatif, et i
 ```lua
 {
     "pouet" : acts
-        >set> nbr 10
-        <cvt< (pos nbr)
-    : 
+        set nbr 10
+        ~cvt (pos nbr)
+    :|
 }
 
-=#pouet()#-3
+=pouet()-3;
 ```  
 Résultat : `+7`
 
@@ -150,7 +197,7 @@ Les bool indiquent si c'est vrai `1` ou faux `0`, et possède un commentaire per
     "pouet" 1"C'est vrai"
 }
 
-: pouet == 1"Oui" :
+: pouet == 1"Oui" :|
 ```  
 Résultat : `1""`
 ## none  
@@ -165,7 +212,7 @@ Les none c'est... rien, qu'on renvoie par exemple dans une condition si on ne ve
     "pouet" O"Il n'y a un aucun"
 }
 
-: pouet == O"Nul" :
+: pouet == O"Nul" :|
 ```  
 Résultat : `1""`
 ## calc
@@ -178,7 +225,7 @@ Ils peuvent être utilisées sans être appelés, si vous les appelez vous pouve
 - Code : 
 ```lua
 {
-    "pouet" =#nbr#+10
+    "pouet" =nbr+10;
 }
 
 pouet({"nbr" +5})
@@ -197,8 +244,8 @@ Les conditions sont composées de comparaisons et/ou d'actions, elles sont oblig
     "lettre" "a"
     "pouet" : lettre inn mot
          then
-             <get< r"#lettre# est dans #mot# !"
-    :
+             get r"#lettre# est dans #mot# !"
+    :|
 }
 
 "pouet"({"mot" "arbre"})
@@ -215,14 +262,14 @@ Les result sont un type un peu spécial, on ne peut pas en créer, et on l'obtie
 {
     "pomme" "rouge"
     "pouet" : acts
-        <ale< (+0 +10) (+4 +13)
-        <get< pomme
+        ~ale (+0 +10) (+4 +13)
+        get pomme
     :
 }
 
 pouet()
-#pouet()|"ale"#
-#pouet()|"ale"|+1#
+#pouet() "ale"#|
+#pouet() "ale" +1#|
 ```  
 Résultats :  
 `((+4 +12), "rouge")`  
