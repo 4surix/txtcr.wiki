@@ -1,87 +1,3 @@
-## bloc 
-
-- Balise : `<>`  
-- Exemple : `<N#Exemple I#{"a" "b"}>`  
-- Explication :  
-Les bloc peuvent être constitué d'un nom, d'un "main", de "base", et d'infos.  
-Aucune de ces catégories son obligatoire.  
-    - Le nom du bloc, définie avec la balise `N#`, ne sert pas à grand chose, mise à part pour les erreurs cela donne le nom du bloc où l'erreur à été levée.  
-    - Le "main" d'un bloc, définie avec la balise `M#`, permet de rendre le bloc appelable et la valeur écrite à coter doit être le nom de la variable (définie dans les infos du bloc) qui contient l'objet à appelé, si cette objet n'est pas appelable cela renvoie l'objet tel quel.  
-    - Les "bases" d'un bloc, définie avec la balise `B#`, permet de mettre à des variables une valeur de base, cela permet dans un cas où une variable n'est définie nul part dans le programme de piocher dans les bases en dernier recourt.  
-    - Les infos d'un bloc, défini avec la balise `I#`, c'est toute les variables du bloc, comme un dict (voir juste en bas).   
-
-En résumé, un bloc c'est un dict, avec un nom et la possibilité de mettre des valeur par défaut pour certaine variable et de le rendre appelable en mettant le nom de la variable à appeler.  
-- En prog : 
-```lua
-<
-    N#"Pouf"
-    B#{"pomme" "rouge"}
-    M#"début"
-    I#{
-        "pouet" : acts
-            get pomme
-        :|
-        "début" "fraise" 
-    }
->
-
-pouet()
-```  
-Résultat : `"rouge"`
-
-## dict
-
-- Balise : `{}`  
-- Exemple : `{"poire" "pomme"}`  
-- Explication :  
-Les dict permettent d'associer une valeur (de tout et n'importe quel type) à une clé (de type str, pos, neg, tuple). La clé permet de récupérer la valeur.  
-- En prog : 
-```lua
-{
-    "pouet" {
-        "pomme" "poire"
-    }
-}
-
-#pouet "pomme"#|
-```  
-Résultat : `"poire"`
-
-## list  
-
-- Balise : `[]`  
-- Exemple : `["pouet" +12]`  
-- Explication :  
-Les list permettent de contenir des objets à la suite, pour récupérer un objet il faut sa position, attention on commence par 0 !  
-- En prog : 
-```lua
-{
-    "pouet" [
-        "pomme" "poire"
-    ]
-}
-
-##"pouet"#| +1#|
-```  
-Résultat : `"poire"`
-## tuple
-
-- Balise : `()`  
-- Exemple : `(-14 "buisson")`  
-- Explication :  
-C'est pareil que les list, sauf qu'un tuple ne peut pas être modifié !  
-- En prog : 
-```lua
-{
-    "pouet" (
-        "pomme" "poire"
-    )
-}
-
-#pouet +1#|
-```  
-Résultat : `"poire"`
-
 ## str
 
 - Balise : `"`  
@@ -215,6 +131,7 @@ Les none c'est... rien, qu'on renvoie par exemple dans une condition si on ne ve
 : pouet == O"Nul" :|
 ```  
 Résultat : `1""`
+
 ## calc
 
 - Balise : `=`  
@@ -235,7 +152,7 @@ Résultat : `+15`
 ## cond
 
 - Balise : `:`  
-- Exemple : `: "a" inn "arbre" :`  
+- Exemple : `: "a" inn "arbre" :|`  
 - Explication :  
 Les conditions sont composées de comparaisons et/ou d'actions, elles sont obligatoirement appelable
 - Code : 
@@ -251,6 +168,7 @@ Les conditions sont composées de comparaisons et/ou d'actions, elles sont oblig
 "pouet"({"mot" "arbre"})
 ```  
 Résultat : `"a est dans arbre !"`
+
 ## result
 
 - Balise : `Aucune`  
@@ -275,3 +193,88 @@ Résultats :
 `((+4 +12), "rouge")`  
 `(+4 +12)`  
 `+12`  
+
+## tuple
+
+- Balise : `()`  
+- Exemple : `(-14 "buisson")`  
+- Explication :  
+C'est pareil que les list, sauf qu'un tuple ne peut pas être modifié !  
+- En prog : 
+```lua
+{
+    "pouet" (
+        "pomme" "poire"
+    )
+}
+
+#pouet +1#|
+```  
+Résultat : `"poire"`
+
+## list  
+
+- Balise : `[]`  
+- Exemple : `["pouet" +12]`  
+- Explication :  
+Les list permettent de contenir des objets à la suite, pour récupérer un objet il faut sa position, attention on commence par 0 !  
+- En prog : 
+```lua
+{
+    "pouet" [
+        "pomme" "poire"
+    ]
+}
+
+##"pouet"#| +1#|
+```  
+Résultat : `"poire"`
+
+## dict
+
+- Balise : `{}`  
+- Exemple : `{"poire" "pomme"}`  
+- Explication :  
+Les dict permettent d'associer une valeur (de tout et n'importe quel type) à une clé (de type str, pos, neg, tuple). La clé permet de récupérer la valeur.  
+- En prog : 
+```lua
+{
+    "pouet" {
+        "pomme" "poire"
+    }
+}
+
+#pouet "pomme"#|
+```  
+Résultat : `"poire"`
+
+## bloc 
+
+- Balise : `<>`  
+- Exemple : `<N#Exemple I#{"a" "b"}>`  
+- Explication :  
+Les bloc peuvent être constitué d'un nom, d'un "main", de "base", et d'infos.  
+Aucune de ces catégories son obligatoire.  
+    - Le nom du bloc, définie avec la balise `N#`, ne sert pas à grand chose, mise à part pour les erreurs cela donne le nom du bloc où l'erreur à été levée.  
+    - Le "main" d'un bloc, définie avec la balise `M#`, permet de rendre le bloc appelable et la valeur écrite à coter doit être le nom de la variable (définie dans les infos du bloc) qui contient l'objet à appelé, si cette objet n'est pas appelable cela renvoie l'objet tel quel.  
+    - Les "bases" d'un bloc, définie avec la balise `B#`, permet de mettre à des variables une valeur de base, cela permet dans un cas où une variable n'est définie nul part dans le programme de piocher dans les bases en dernier recourt.  
+    - Les infos d'un bloc, défini avec la balise `I#`, c'est toute les variables du bloc, comme un dict (voir juste en bas).   
+
+En résumé, un bloc c'est un dict, avec un nom et la possibilité de mettre des valeur par défaut pour certaine variable et de le rendre appelable en mettant le nom de la variable à appeler.  
+- En prog : 
+```lua
+<
+    N#"Pouf"
+    B#{"pomme" "rouge"}
+    M#"début"
+    I#{
+        "pouet" : acts
+            get pomme
+        :|
+        "début" "fraise" 
+    }
+>
+
+pouet()
+```  
+Résultat : `"rouge"`
