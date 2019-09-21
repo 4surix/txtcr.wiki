@@ -4,7 +4,7 @@
 - Ecrivez dans la fenêtre qui apparaît : `%appdata%` et appuyez sur entrée
 - Créez un nouveau dossier `TCR`
 - Mettez à l'intérieur le contenue du dossier `Logi` (cliquez ici pour l'avoir)
-- Créez un raccourcie du logiciel `TCRLogi.tcr` (`Clic droit` -> `Créer raccourcie`) puis le mettre sur le bureau
+- Créez un raccourcie du logiciel `TCRLogi.tcr` (`Clic droit sur le logi` -> `Créer raccourcie`) puis le mettre sur le bureau
 - Et c'est bon ! 
 
 ## Associer l’extension .tcr au langage
