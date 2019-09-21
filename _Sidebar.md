@@ -2,3 +2,4 @@
 - [Comparaisons](https://github.com/4surix/txtcr/wiki/Comparaisons)
 - [Actions](https://github.com/4surix/txtcr/wiki/Actions)
 - [Opérations](https://github.com/4surix/txtcr/wiki/Op%C3%A9rations)
+- [Installation](https://github.com/4surix/txtcr/wiki/Installation)
