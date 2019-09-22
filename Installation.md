@@ -24,4 +24,4 @@ _Disponible que sur Windows, désolé, j'essayerai pour faire aussi Linux et Mac
 - Effacer le chemin, remplacez le par : `%appdata%` , et si ça ne fonctionne pas essayez ça : `C:\Users\NOM DE VOTRE SESSION WINDOWS\AppData\Roaming\TCR`
 - Puis appuyez sur entrée
 - Double cliquez sur le logiciel `TCRLogi.exe`
-- Validez si besoin, et voilà !
+- Validez/Appliquez si besoin, et voilà !
