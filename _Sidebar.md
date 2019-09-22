@@ -1,4 +1,5 @@
 - [Types](https://github.com/4surix/txtcr/wiki/Types)
+- [Conditions](https://github.com/4surix/txtcr/wiki/Condition)
 - [Comparaisons](https://github.com/4surix/txtcr/wiki/Comparaisons)
 - [Actions](https://github.com/4surix/txtcr/wiki/Actions)
 - [Opérations](https://github.com/4surix/txtcr/wiki/Op%C3%A9rations)
