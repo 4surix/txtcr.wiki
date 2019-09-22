@@ -12,3 +12,5 @@ Mais BioWolf a eu l'idée de séparer totalement la partie langage de la partie 
 Vous retrouverez du coup un dossier langage et un dossier format (si j'ai push entre-deux) avec des exemples dedans.  
 
 La documentation se comporte principalement sur la partie langage, mais je ferais la partie format bientôt !  
+
+Cliquez sur une des pages à droites pour en savoir plus !
