@@ -1,6 +1,10 @@
+Voici les types que l'on peut retrouver dans le langage.  
+Presque tout les types on une balise ouvrante et parfois aussi une balise fermante.  
+
 ## str
 
-- Balise : `"`  
+- Balise ouvrante : `"`  
+- Balise fermante : `"`  
 - Exemple : `"Pomme de terre"`  
 - Explication :  
 Les str c'est du texte tout simplement, on peut mettre tout est n'importe quoi dedans, sauf 1 exceptions :  
@@ -18,7 +22,8 @@ Résultat : `"pomme #paf#"`
 
 ## rstr
 
-- Balise : `r"`  
+- Balise ouvrante : `r"`  
+- Balise fermante : `"`  
 - Exemple : `r"Pomme de terre"`  
 - Explication :  
 C'est un str mais avec les redirections activées.  
@@ -36,7 +41,8 @@ Résultat : `"pomme haricot"`
   
 ## bytes
 
-- Balise : `'`  
+- Balise ouvrante : `'`  
+- Balise fermante : `'`  
 - Exemple : `'Armoire'`  
 - Explication :  
 Il n'y a pas vraiment de particularité (pour le moment en tout cas) avec ce type, c'est, en résumé, comme le type str, sauf qu'on le manipule avec des nombres
@@ -52,7 +58,8 @@ Résultat : `+97`
 
 ## pos
 
-- Balise : `+`  
+- Balise ouvrante : `+`  
+- Balise fermante : `Aucune`  
 - Exemple : `+123`  
 - Explication :  
 Ce sont les nombres positifs, ils peuvent s'additionner, se soustraire, être entiers ou décimaux, bref ce sont des nombres  
@@ -68,7 +75,8 @@ Résultat : `+22`
 
 ## neg
 
-- Balise : `-`  
+- Balise ouvrante : `-` 
+- Balise fermante : `Aucune`  
 - Exemple : `-456`  
 - Explication :  
 Pareil que les pos mais cela concerne les nombres négatifs
@@ -103,7 +111,8 @@ Résultat : `+7`
 
 ## bool
 
-- Balise : `1` et `0`
+- Balise ouvrante : `1"` ou `0"`
+- Balise fermante : `"` 
 - Exemple : `1"C'est vrai"`
 - Explication :  
 Les bool indiquent si c'est vrai `1` ou faux `0`, et possède un commentaire personnalisable qui est comme un str  
@@ -118,7 +127,8 @@ Les bool indiquent si c'est vrai `1` ou faux `0`, et possède un commentaire per
 Résultat : `1""`
 ## none  
 
-- Balise : `O`
+- Balise ouvrante : `O"`
+- Balise fermante : `"` 
 - Exemple : `O"C'est vide"`
 - Explication :  
 Les none c'est... rien, qu'on renvoie par exemple dans une condition si on ne veut rien renvoyer, ils possèdent aussi un commentaire personnalisable qui est comme un str  
@@ -134,7 +144,8 @@ Résultat : `1""`
 
 ## calc
 
-- Balise : `=`  
+- Balise ouvrante : `=`  
+- Balise fermante : `;` 
 - Exemple : `=3*(10+2)`  
 - Explication :  
 C'est la façon de faire des calculs, les redirections peuvent être utilisées, exemple : `=6*#nbr_oiseaux#+2`  
@@ -151,7 +162,8 @@ Résultat : `+15`
 
 ## cond
 
-- Balise : `:`  
+- Balise ouvrante : `:`  
+- Balise fermante : `:|` 
 - Exemple : `: "a" inn "arbre" :|`  
 - Explication :  
 Les conditions sont composées de comparaisons et/ou d'actions, elles sont obligatoirement appelable
@@ -196,7 +208,8 @@ Résultats :
 
 ## tuple
 
-- Balise : `()`  
+- Balise ouvrante : `(`
+- Balise fermante : `)`  
 - Exemple : `(-14 "buisson")`  
 - Explication :  
 C'est pareil que les list, sauf qu'un tuple ne peut pas être modifié !  
@@ -214,7 +227,8 @@ Résultat : `"poire"`
 
 ## list  
 
-- Balise : `[]`  
+- Balise ouvrante : `[`
+- Balise fermante : `]`   
 - Exemple : `["pouet" +12]`  
 - Explication :  
 Les list permettent de contenir des objets à la suite, pour récupérer un objet il faut sa position, attention on commence par 0 !  
@@ -232,7 +246,8 @@ Résultat : `"poire"`
 
 ## dict
 
-- Balise : `{}`  
+- Balise ouvrante : `{`
+- Balise fermante : `}`   
 - Exemple : `{"poire" "pomme"}`  
 - Explication :  
 Les dict permettent d'associer une valeur (de tout et n'importe quel type) à une clé (de type str, pos, neg, tuple). La clé permet de récupérer la valeur.  
@@ -250,7 +265,8 @@ Résultat : `"poire"`
 
 ## bloc 
 
-- Balise : `<>`  
+- Balise ouvrante : `<`  
+- Balise fermante : `>` 
 - Exemple : `<N#Exemple I#{"a" "b"}>`  
 - Explication :  
 Les bloc peuvent être constitué d'un nom, d'un "main", de "base", et d'infos.  
