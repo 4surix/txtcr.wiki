@@ -13,7 +13,7 @@ _Disponible que sur Windows, désolé, j'essayerai pour faire aussi Linux et Mac
 
 ## Associer l’extension .tcr au langage
 
-- Si vous n'avez pas du fichier qui a comme extension `.tcr` :
+- Si vous n'avez pas de fichier qui a comme extension `.tcr` :
   - Vérifiez que vous voyez bien les extensions de fichiers affichés (`.png`, `.txt`, ect...)
   - Si vous ne les avez pas, voici un tuto : [_source_](https://www.astuces-aide-informatique.info/296/extension-fichier-windows)
       - **Windows 7** : 
