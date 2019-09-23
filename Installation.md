@@ -4,9 +4,10 @@ _Disponible que sur Windows, désolé, j'essayerai pour faire aussi Linux et Mac
 
 - Appuyez sur la touche `Windows` (celle avec la fenêtre) et en même temps la touche `r`
 - Ecrivez dans la fenêtre qui apparaît : `%appdata%` et appuyez sur entrée
-- Créez un nouveau dossier `TCR`
-- Mettez à l'intérieur du dossier `TCR` le **contenue** du dossier `logi`, [(cliquez ici pour télécharger le dossier)](https://drive.google.com/uc?authuser=0&id=1lCEkbTUS2f0Et_AmmIzM1byDCfHwd7uP&export=download).  
-- Créez un raccourcie du logiciel `TCRLogi.exe` (`Clic droit sur le logi` -> `Créer raccourcie`) puis le mettre sur le bureau
+- Normalement une fenêtre s'ouvre, et créez un nouveau dossier `TCR` dedans
+- Téléchargez le langage, [(cliquez ici pour télécharger)](https://drive.google.com/uc?authuser=0&id=1lCEkbTUS2f0Et_AmmIzM1byDCfHwd7uP&export=download).
+- Une fois le `.zip` téléchargé, ouvrez le, et mettez à l'intérieur du dossier `TCR` (que vous avez créez) le **contenue** du dossier `logi` (qui est dans le `.zip`)
+- Créez un raccourcie du logiciel `TCRLogi.exe` (`Clic droit sur le logi` -> `Créer raccourcie`) puis le mettre sur le bureau _(comme ça pas besoin de faire plein de manipulation si vous voulez accéder un jour au logiciel)_ 
 - Et c'est bon ! 
 
 ## Associer l’extension .tcr au langage
