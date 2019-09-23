@@ -21,7 +21,8 @@ _Disponible que sur Windows, désolé, j'essayerai pour faire aussi Linux et Mac
     - Cliquez sur `Rechercher une autre application sur ce PC` (Tout en bas)  
 - Appuyez sur la barre, avec le nom des dossiers tout en haut, dans une zone vide
 - Un chemin va apparaître surligné en bleu
-- Effacer le chemin, remplacez le par : `%appdata%` , et si ça ne fonctionne pas essayez ça : `C:\Users\NOM DE VOTRE SESSION WINDOWS\AppData\Roaming\TCR`
-- Puis appuyez sur entrée
+- Effacer le chemin, remplacez le par : `%appdata%`
+- Puis appuyez sur entrée et cela va vous redirigez vers un autre dossier (`Roaming`) _(si ça ne fonctionne pas, au lieu de `%appdata%` essayez de remplacer par ça : `C:\Users\NOM DE VOTRE SESSION WINDOWS\AppData\Roaming`)_
+- Rentrez dans le dossier `TCR`
 - Double cliquez sur le logiciel `TCRLogi.exe`
 - Validez/Appliquez si besoin, et voilà !
