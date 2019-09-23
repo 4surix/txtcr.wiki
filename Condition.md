@@ -4,7 +4,7 @@ Il peut avoir des conditions dans des conditions.
 
 `: "a" inn "arbre" :|` , c'est une condition qui renvoie vrai.  
 
-Pour rajouter des actions qui exécuterons en fonction du renvoie, il faut utiliser `then` pour vrai et `else` pour faux.  
+Pour rajouter des actions qui s'exécuterons en fonction du renvoie, il faut utiliser `then` pour vrai et `else` pour faux.  
 ```lua
 : "a" inn "arbre"
     then
@@ -14,7 +14,7 @@ Pour rajouter des actions qui exécuterons en fonction du renvoie, il faut utili
 :|
 ```
   
-Vous pouvez aussi mettre `if` au début mais ce n'est pas obligatoire, cela devient obligatoire quand vous mettez des paramètres au tout début.  
+Vous pouvez aussi mettre `if` mais ce n'est pas obligatoire, cela devient obligatoire quand vous mettez des paramètres.  
 ```lua
 : ("lettre")
     if lettre inn "arbre"
@@ -42,8 +42,9 @@ Reviens à écrire :
 :|
 ```
   
-Il y a aussi `up`, il faut écrire des comparaisons à coter, si elle sont vrai cela renvoie en haut de la condition.  
-```
+Il y a aussi `up`.  
+A coter de `up` il faut écrire des comparaisons, si elles sont vrai, cela renvoie en haut de la condition, sinon cela quitte.  
+```lua
 : ("nbr")
     if =nbr%2; == 0
     then
@@ -53,7 +54,7 @@ Il y a aussi `up`, il faut écrire des comparaisons à coter, si elle sont vrai 
     up nbr < 1000
 :|
 ```
-Si le nombre est un multiple de 2, on additionne 7, sinon on retire 18, puis si le nombre est inférieur à 1000, on revient au haut de la condition et on refait, sinon on quitte la condition.  
+_Si le nombre est un multiple de 2, on additionne 7, sinon on retire 18, puis si le nombre est inférieur à 1000, on revient en haut de la condition et on refait, sinon on quitte._  
   
 Notez que la façons d'ont vous écrivez ne change rien, tant que vous respectez les balises et la syntaxes cela fonctionne.  
 Ecrire :
@@ -74,19 +75,19 @@ poire fraise add (poire +1)
 ```
 Vous pouvez écrire comme vous voulez, mais écrivez de façons lisible et clair, de façon à ce que vous, et les autres, puissent comprendre facilement vos programmes.  
 
-Rajoutez des commentaires pour rendre cela plus compréhensible pour les autres. Un commentaire commence par `//` et fini par `//`.
+Rajoutez des commentaires pour rendre cela plus compréhensible pour les autres et pour vous quand vous relirez vos programmes plus tard.  
+Un commentaire commence par `//` et fini par `//`.  
 ```lua
 {
     //Condition pour créer des chiffres aléatoirement//
-    "crea_nbr_alea" : ("limite")
-        acts
-        //Création de la liste qui va contenir les nombre//
+    "crea_nbr_alea" : ("limite") acts
+        //Création de la liste qui va contenir les nombres//
         set liste_nbr_alea []
-        //Création d'une variable du nom de boucle pour savoir combien de boucle à été faite//
+        //Création variable du nom de boucle pour savoir combien de boucle à été faite//
         set boucle +0 //On met +0 car pour l'instant aucune boucle n'est faite//
-        //get (comme plein d'autre action comme set) exécute les objets appelable//
+        //get (comme plein dautre action comme set) exécute les objets appelable//
         get : acts
-                //Création d'un nombre aléatoirement entre +1 et +12//
+                //Création nombre aléatoirement entre +1 et +12//
                 ale nbr_alea (+1 +12)
                 //Ajout du nombre dans la liste//
                 add (liste_nbr_alea nbr_alea)
