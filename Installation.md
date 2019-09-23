@@ -13,12 +13,33 @@ _Disponible que sur Windows, désolé, j'essayerai pour faire aussi Linux et Mac
 
 ## Associer l’extension .tcr au langage
 
+- Si vous n'avez pas du fichier qui a comme extension `.tcr` :
+  - Vérifiez que vous voyez bien les extensions de fichiers affichés (`.png`, `.txt`, ect...)
+  - Si vous ne les avez pas, voici un tuto : [_source_](https://www.astuces-aide-informatique.info/296/extension-fichier-windows)
+      - **Windows 7** : 
+        - Ouvrir l’explorateur de fichiers (ouvrir un dossier par exemple)
+        - Cliquer sur l’onglet Organiser
+        - Sélectionner Options des dossiers et de recherche
+        - Cliquer sur l’onglet Affichage
+        - Décocher la case Masquer les extensions des fichiers dont le type est connu
+      - **Windows 8/10** : 
+        - Ouvrir l’explorateur de fichiers (ouvrir un dossier par exemple)
+        - Cliquer sur l’onglet Affichage
+        - Sélectionner les Options (dans le ruban à droite)
+        - Sélectionner Modifier les options des dossiers et de recherche
+        - Cliquer sur l’onglet Affichage
+        - Décocher la case Masquer les extensions des fichiers dont le type est connu
+  - Clic droit sur le bureau ou dans un dossier
+  - Cliquez sur `Nouveau`
+  - Choisissez `Document texte` _(ou autre, le but c'est d'avoir un nouveau fichier)_
+  - Le fichier va apparaître, effacez son nom et son extension, il faut qu'il n'y a plus de texte, puis écrivez un nom qui vous passe par la tête et à la fin écrivez `.tcr`, exemple : `pouet.tcr`
+  - Appuyez sur entrée, un message va surement vous dire si vous êtes sûr de modifier l’extension du fichier, car modifier une extension peut rendre le fichier inutilisable, ici c'est un nouveau fichier et un veux un fichier en `.tcr` donc vous validez. Et c'est fini ! 
 - Cliquez droit sur un fichier qui a comme extension `.tcr`
 - Cliquez sur `Propriété` (Tout en bas)
 - Cliquez sur `Modifier` (Vers le milieu avec l'indication `S'ouvre avec`)  
-- **Windows 7**  
+- **Windows 7** :
     - Cliquez sur `Parcourir` (Tout en bas)  
-- **Windows 8/10**  
+- **Windows 8/10** :
     - Cliquez sur `Plus d'application`  
     - Cliquez sur `Rechercher une autre application sur ce PC` (Tout en bas)  
 - Appuyez sur la barre, avec le nom des dossiers tout en haut, dans une zone vide
