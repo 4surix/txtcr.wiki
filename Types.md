@@ -13,12 +13,12 @@ Vous pouvez aussi utiliser les retours à la ligne `\n` et les tabulations `\t`.
 - Code : 
 ```lua
 {
-    "pouet" "pomme #paf#"
+    "pouet" "pomme #'paf'#"
 }
 
-#pouet#|
+pouet
 ```  
-Résultat : `"pomme #paf#"`
+Résultat : `"pomme #'paf'#"`
 
 ## rstr
 
@@ -32,7 +32,7 @@ Les str avec redirection peuvent être utilisés sans être appelés, si vous le
 - Code : 
 ```lua
 {
-    "pouet" r"pomme #paf#"
+    "pouet" r"pomme #'paf'#"
 }
 
 "pouet"({"paf" "haricot"})
@@ -45,7 +45,8 @@ Résultat : `"pomme haricot"`
 - Balise fermante : `'`  
 - Exemple : `'Armoire'`  
 - Explication :  
-Il n'y a pas vraiment de particularité (pour le moment en tout cas) avec ce type, c'est, en résumé, comme le type str, sauf qu'on le manipule avec des nombres
+Il n'y a pas vraiment de particularité (pour le moment en tout cas) avec ce type, c'est, en résumé, comme le type str, sauf qu'on le manipule avec des nombres.  
+On peut l'utiliser aussi pour les redirections dans un str, cela évite de mettre des `\`, exemple : `"poire #\"pomme\"# fraise"` = `"poire #'pomme'# fraise`
 - Code : 
 ```lua
 {
