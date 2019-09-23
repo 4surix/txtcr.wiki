@@ -5,7 +5,7 @@ _Disponible que sur Windows, désolé, j'essayerai pour faire aussi Linux et Mac
 - Appuyez sur la touche `Windows` (celle avec la fenêtre) et en même temps la touche `r`
 - Ecrivez dans la fenêtre qui apparaît : `%appdata%` et appuyez sur entrée
 - Créez un nouveau dossier `TCR`
-- Mettez à l'intérieur le **contenue** du dossier `logi`, [(cliquez ici pour télécharger le dossier)](https://drive.google.com/uc?authuser=0&id=1lCEkbTUS2f0Et_AmmIzM1byDCfHwd7uP&export=download).  
+- Mettez à l'intérieur du dossier `TCR` le **contenue** du dossier `logi`, [(cliquez ici pour télécharger le dossier)](https://drive.google.com/uc?authuser=0&id=1lCEkbTUS2f0Et_AmmIzM1byDCfHwd7uP&export=download).  
 - Créez un raccourcie du logiciel `TCRLogi.exe` (`Clic droit sur le logi` -> `Créer raccourcie`) puis le mettre sur le bureau
 - Et c'est bon ! 
 
