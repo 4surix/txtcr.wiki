@@ -25,7 +25,7 @@ Exemple :
 - `del pomme poire` Supprime la variable pomme et poire
 
 ## eli
-Supprime valeur à variable 
+Elimine valeur à variable 
 Exemple :  
 - `eli (pomme +1)` Enlève 1 de pomme (pomme doit être un pos, neg, list ou dict)
 - `eli (pomme "a" nouv_pomme)` Enlève "a" de pomme (pomme doit être un str, list ou dict) et enregistre la nouvelle valeur dans nouv_pomme
