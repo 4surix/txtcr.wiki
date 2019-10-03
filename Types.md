@@ -174,7 +174,9 @@ Les conditions sont composées de comparaisons et/ou d'actions, elles sont oblig
     "lettre" "a"
     "pouet" : lettre inn mot
          then
-             get r"#lettre# est dans #mot# !"
+             get r"#'lettre'# est dans #'mot'# !"
+         else
+             get r"#'lettre'# n'est pas dans #'mot'# !"
     :|
 }
 
