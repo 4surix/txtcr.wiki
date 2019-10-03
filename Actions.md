@@ -25,7 +25,7 @@ Exemple :
 - `del pomme poire` Supprime la variable pomme et poire
 
 ## eli
-Elimine valeur à variable 
+Elimine valeur à variable  
 Exemple :  
 - `eli (pomme +1)` Enlève 1 de pomme (pomme doit être un pos, neg, list ou dict)
 - `eli (pomme "a" nouv_pomme)` Enlève "a" de pomme (pomme doit être un str, list ou dict) et enregistre la nouvelle valeur dans nouv_pomme
@@ -36,7 +36,7 @@ Exemple :
 - `set pomme "poire"` la variable pomme vaut maintenant "poire"
 
 ## get
-Retourne valeur(s)/variable(s)
+Retourne valeur(s)/variable(s)  
 Exemple :    
 - `get pomme` Retourne la valeur de la variable pomme
 
@@ -47,7 +47,7 @@ Exemple :
 - `~typ pomme` Récupère le type de la valeur de la variable pomme et le renvoie
 
 ## len
-Récupère le nombre d'élément d'un objet
+Récupère le nombre d'élément d'un objet  
 Exemple :  
 - `len taille_pomme pomme` Enregistre le nombre d’élément de pomme dans la variable taille_pomme
 
