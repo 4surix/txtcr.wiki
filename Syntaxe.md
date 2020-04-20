@@ -3,11 +3,11 @@
 - `N#` Définie le nom de l'objet  
 - `D#` Définie la description de l'objet  
 - `R#` Revoit son contenue l'orque l'objet est seul
-- `S#` Revoit son contenue l'orque l'objet est convertie en str
-- `T#` Définie une date
+- `S#` Revoit son contenue l'orque l'objet est convertie en texte
+- `T#` Définie une date/heure
 - `C#` Définie la commande/le code de la requête
-- `H#` Définie le hash
-- `I#` Balise pour les infos, toujours un dictionnaire
+- `H#` Définie le hash (concernant principalement pour la sécurité)
+- `I#` Balise pour les infos, toujours un [dictionnaire](https://github.com/4surix/txtcr/wiki/Syntaxe#dictionnaire)
 
 ## Types : 
 
@@ -29,6 +29,10 @@
 	- Vide: `""`
 	- Non-vide: `"abricot"`
 - Explication: Représente du texte. Correspond au type [str](https://docs.python.org/3/library/stdtypes.html#str) en [Python](https://www.python.org/).
+- Échappement: Le caractère d'échappement correspond a `\`.
+	- `\"`, permet de mettre le caractère `"` et d'éviter de refermer.
+	- `\t`, permet de rajouter une tabulation.
+	- `\n`, permet de rajouter un retour à la ligne.
 
 ### Chaîne d'octet
 
@@ -36,6 +40,10 @@
 	- Vide: `''`
 	- Non-vide: `'armoire'`
 - Explication: Représente une chaîne d'octet. Correspond au type [bytes](https://docs.python.org/3/library/stdtypes.html#bytes) en [Python](https://www.python.org/).
+- Échappement: Le caractère d'échappement correspond a `\`.
+	- `\'`, permet de mettre le caractère `'` et d'éviter de refermer.
+	- `\t`, permet de rajouter une tabulation.
+	- `\n`, permet de rajouter un retour à la ligne.
 
 ### Booléen
 
