@@ -20,7 +20,7 @@
 
 ### Nombre
 
-- Exemples:  `123`, `-34`, `7.987`, `-56.098`
+- Exemples: `123`, `-34`, `7.987`, `-56.098`
 - Explication: Nombre positif, négatif, entier, à virgule. Correspond aux types [int](https://docs.python.org/3/library/stdtypes.html#int) et [float](https://docs.python.org/3/library/stdtypes.html#float) en [Python](https://www.python.org/).
 
 ### Texte
@@ -47,16 +47,12 @@
 
 ### Booléen
 
-- Exemple:
-	- Vide: `0''` ou `1''`
-	- Non-vide: `0'pif'` ou `1'paf'`
-- Explication: Indique si cela est faux `0''` ou vrai `1''`. Correspond au type [bool](https://docs.python.org/3/library/stdtypes.html#boolean-values) en [Python](https://www.python.org/).
+- Exemple: `False` ou `True`
+- Explication: Indique si cela est faux `False` ou vrai `True`. Correspond au type [bool](https://docs.python.org/3/library/stdtypes.html#boolean-values) en [Python](https://www.python.org/).
 
 ### None
 
-- Exemple:
-	- Vide: `O''`
-	- Non-vide: `O'puf'`
+- Exemple : `None`
 - Explication: Indique une valeur null. Correspond au type [none](https://docs.python.org/3/library/stdtypes.html#the-null-object) en [Python](https://www.python.org/).
 
 ### Liste
@@ -127,7 +123,7 @@ Cela ressemblerai à ça :
  I#{"uid" 876793
     "salon" 1234567890
     "message" "Piou piou piou."
-    "fichier" O''
+    "fichier" None
  }
 >
 ```
