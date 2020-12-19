@@ -1,14 +1,3 @@
-## Balises de catégorie :
-
-- `N#` Définie le nom de l'objet  
-- `D#` Définie la description de l'objet  
-- `R#` Revoit son contenue l'orque l'objet est seul
-- `S#` Revoit son contenue l'orque l'objet est convertie en texte
-- `T#` Définie une date/heure
-- `C#` Définie la commande/le code de la requête
-- `H#` Définie le hash (concernant principalement pour la sécurité)
-- `I#` Balise pour les infos, toujours un [dictionnaire](https://github.com/4surix/txtcr/wiki/Syntaxe#dictionnaire)
-
 ## Types : 
 
 ### Commentaire
@@ -33,6 +22,13 @@
 	- `\"`, permet de mettre le caractère `"` et d'éviter de refermer.
 	- `\t`, permet de rajouter une tabulation.
 	- `\n`, permet de rajouter un retour à la ligne.
+
+### Texte simple
+
+- Exemple:
+	- Vide: `N'existe pas`
+	- Non-vide: `poire`
+- Explication: Représente du texte simple; sans espace, ni balise, ni échappement. Correspond au type [str](https://docs.python.org/3/library/stdtypes.html#str) en [Python](https://www.python.org/).
 
 ### Chaîne d'octet
 
@@ -83,7 +79,54 @@
 	- Non-vide: `<N#ZOUP I#{"puik" "pouik"}>`
 - Explication: Représente une classe avec des paramètres (voir [Balises de catégorie](https://github.com/4surix/txtcr/wiki/Syntaxe#balises-de-cat%C3%A9gorie-)). Correspond approximativement au [class](https://docs.python.org/3/reference/compound_stmts.html#class) en [Python](https://www.python.org/).
 
-## Contextes
+## Balises de catégorie :
+
+- `N#` Définie le nom de l'objet  
+- `D#` Définie la description de l'objet  
+- `R#` Revoit son contenue l'orque l'objet est seul
+- `S#` Revoit son contenue l'orque l'objet est convertie en texte
+- `T#` Définie une date/heure
+- `C#` Définie la commande/le code de la requête
+- `H#` Définie le hash (concernant principalement pour la sécurité)
+- `I#` Balise pour les infos, toujours un [dictionnaire](https://github.com/4surix/txtcr/wiki/Syntaxe#dictionnaire)
+- `L#` Définie la position et hash des valeurs bloquées.
+
+## Fonctionnalités : 
+
+### Clefs globales
+
+Exemple : 
+```
+[
+    :pomme
+    :poire
+    {
+        verte // -> pomme = verte //
+        jaune // -> poire = jaune //
+    }
+    {
+        rouge // -> pomme = rouge //
+        verte // -> poire = verte //
+    }
+]
+```
+
+### Valeurs bloquées
+
+Exemple : 
+```
+{
+    name Papatie
+    img pppppppppp.png
+    // On bloque le token avec @
+        car c'est sensé être constant,
+        contrairement au nom, l'image, ect...
+    //
+    token @ DFGYU7.6543Z.DCFU6
+}
+```
+
+## Contextes : 
 
 ### Villes d'un pays
   
